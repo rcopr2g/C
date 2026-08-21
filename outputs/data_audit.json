@@ -1,0 +1,779 @@
+{
+  "files": [
+    {
+      "file": "JBALB_Jan2025.xlsx",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Feb2025.xlsx",
+      "valid_rows": 336,
+      "operational_days": 28,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Mar2025.xlsx",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Apr2025.xlsx",
+      "valid_rows": 360,
+      "operational_days": 30,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_May2025.xlsx",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "mapped_columns": [
+        "CW_CLR",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "NTU",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "TW_FLOW"
+      ]
+    },
+    {
+      "file": "JBALB_Jun2025.xlsx",
+      "valid_rows": 360,
+      "operational_days": 30,
+      "mapped_columns": [
+        "CW_CLR",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "NTU",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "TW_FLOW"
+      ]
+    },
+    {
+      "file": "JBALB_July2025.xlsx",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "mapped_columns": [
+        "CW_CLR",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "NTU",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "TW_FLOW"
+      ]
+    },
+    {
+      "file": "JBALB_Aug2025.xlsx",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "mapped_columns": [
+        "CW_CLR",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "NTU",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "TW_FLOW"
+      ]
+    },
+    {
+      "file": "JBALB_Sep2025.xlsx",
+      "valid_rows": 359,
+      "operational_days": 30,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Oct2025.xlsx",
+      "valid_rows": 370,
+      "operational_days": 31,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Nov2025.xlsx",
+      "valid_rows": 359,
+      "operational_days": 30,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "JBALB_Dec2025.xlsx",
+      "valid_rows": 371,
+      "operational_days": 31,
+      "mapped_columns": [
+        "ALUM",
+        "CL2",
+        "CW_CLR",
+        "CW_PH",
+        "CW_WELL_LEVEL",
+        "FILT_NTU",
+        "FRIDE",
+        "ML18_FLOW",
+        "ML18_LEVEL",
+        "NTU",
+        "REMARKS",
+        "RIVER_LEVEL",
+        "RW_CLR",
+        "RW_FLOW",
+        "RW_NTU",
+        "RW_PH",
+        "RW_PUMP_DUTY",
+        "TW_FLOW",
+        "TW_PUMP_DUTY"
+      ]
+    },
+    {
+      "file": "2026-01.xls",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "sheet_rows": [
+        {
+          "sheet": "01.01",
+          "day": 1,
+          "rows": 12
+        },
+        {
+          "sheet": "02.01",
+          "day": 2,
+          "rows": 12
+        },
+        {
+          "sheet": "03.01",
+          "day": 3,
+          "rows": 12
+        },
+        {
+          "sheet": "04.01",
+          "day": 4,
+          "rows": 12
+        },
+        {
+          "sheet": "05.01",
+          "day": 5,
+          "rows": 12
+        },
+        {
+          "sheet": "06.01",
+          "day": 6,
+          "rows": 12
+        },
+        {
+          "sheet": "07.01",
+          "day": 7,
+          "rows": 12
+        },
+        {
+          "sheet": "08.01",
+          "day": 8,
+          "rows": 12
+        },
+        {
+          "sheet": "09.01",
+          "day": 9,
+          "rows": 12
+        },
+        {
+          "sheet": "10.01",
+          "day": 10,
+          "rows": 12
+        },
+        {
+          "sheet": "11.01",
+          "day": 11,
+          "rows": 12
+        },
+        {
+          "sheet": "12.01",
+          "day": 12,
+          "rows": 12
+        },
+        {
+          "sheet": "13.01",
+          "day": 13,
+          "rows": 12
+        },
+        {
+          "sheet": "14.01",
+          "day": 14,
+          "rows": 12
+        },
+        {
+          "sheet": "15.01",
+          "day": 15,
+          "rows": 12
+        },
+        {
+          "sheet": "16.01",
+          "day": 16,
+          "rows": 12
+        },
+        {
+          "sheet": "17.01",
+          "day": 17,
+          "rows": 12
+        },
+        {
+          "sheet": "18.01",
+          "day": 18,
+          "rows": 12
+        },
+        {
+          "sheet": "19.01",
+          "day": 19,
+          "rows": 12
+        },
+        {
+          "sheet": "20.01",
+          "day": 20,
+          "rows": 12
+        },
+        {
+          "sheet": "21.01",
+          "day": 21,
+          "rows": 12
+        },
+        {
+          "sheet": "22.01",
+          "day": 22,
+          "rows": 12
+        },
+        {
+          "sheet": "23.01",
+          "day": 23,
+          "rows": 12
+        },
+        {
+          "sheet": "24.01",
+          "day": 24,
+          "rows": 12
+        },
+        {
+          "sheet": "25.01",
+          "day": 25,
+          "rows": 12
+        },
+        {
+          "sheet": "26.01",
+          "day": 26,
+          "rows": 12
+        },
+        {
+          "sheet": "27.01",
+          "day": 27,
+          "rows": 12
+        },
+        {
+          "sheet": "28.01",
+          "day": 28,
+          "rows": 12
+        },
+        {
+          "sheet": "29.01",
+          "day": 29,
+          "rows": 12
+        },
+        {
+          "sheet": "30.01",
+          "day": 30,
+          "rows": 12
+        },
+        {
+          "sheet": "31.01",
+          "day": 31,
+          "rows": 12
+        }
+      ]
+    },
+    {
+      "file": "2026-02.xls",
+      "valid_rows": 336,
+      "operational_days": 28,
+      "sheet_rows": [
+        {
+          "sheet": "01.02",
+          "day": 1,
+          "rows": 12
+        },
+        {
+          "sheet": "02.02",
+          "day": 2,
+          "rows": 12
+        },
+        {
+          "sheet": "03.02",
+          "day": 3,
+          "rows": 12
+        },
+        {
+          "sheet": "04.02",
+          "day": 4,
+          "rows": 12
+        },
+        {
+          "sheet": "05.02",
+          "day": 5,
+          "rows": 12
+        },
+        {
+          "sheet": "06.02",
+          "day": 6,
+          "rows": 12
+        },
+        {
+          "sheet": "07.02",
+          "day": 7,
+          "rows": 12
+        },
+        {
+          "sheet": "08.02",
+          "day": 8,
+          "rows": 12
+        },
+        {
+          "sheet": "09.02",
+          "day": 9,
+          "rows": 12
+        },
+        {
+          "sheet": "10.02",
+          "day": 10,
+          "rows": 12
+        },
+        {
+          "sheet": "11.02",
+          "day": 11,
+          "rows": 12
+        },
+        {
+          "sheet": "12.02",
+          "day": 12,
+          "rows": 12
+        },
+        {
+          "sheet": "13.02",
+          "day": 13,
+          "rows": 12
+        },
+        {
+          "sheet": "14.02",
+          "day": 14,
+          "rows": 12
+        },
+        {
+          "sheet": "15.02",
+          "day": 15,
+          "rows": 12
+        },
+        {
+          "sheet": "16.02",
+          "day": 16,
+          "rows": 12
+        },
+        {
+          "sheet": "17.02",
+          "day": 17,
+          "rows": 12
+        },
+        {
+          "sheet": "18.02",
+          "day": 18,
+          "rows": 12
+        },
+        {
+          "sheet": "19.02",
+          "day": 19,
+          "rows": 12
+        },
+        {
+          "sheet": "20.02",
+          "day": 20,
+          "rows": 12
+        },
+        {
+          "sheet": "21.02",
+          "day": 21,
+          "rows": 12
+        },
+        {
+          "sheet": "22.02",
+          "day": 22,
+          "rows": 12
+        },
+        {
+          "sheet": "23.02",
+          "day": 23,
+          "rows": 12
+        },
+        {
+          "sheet": "24.02",
+          "day": 24,
+          "rows": 12
+        },
+        {
+          "sheet": "25.02",
+          "day": 25,
+          "rows": 12
+        },
+        {
+          "sheet": "26.02",
+          "day": 26,
+          "rows": 12
+        },
+        {
+          "sheet": "27.02",
+          "day": 27,
+          "rows": 12
+        },
+        {
+          "sheet": "28.02",
+          "day": 28,
+          "rows": 12
+        }
+      ]
+    },
+    {
+      "file": "2026-03.xls",
+      "valid_rows": 372,
+      "operational_days": 31,
+      "sheet_rows": [
+        {
+          "sheet": "01.03",
+          "day": 1,
+          "rows": 12
+        },
+        {
+          "sheet": "02.03",
+          "day": 2,
+          "rows": 12
+        },
+        {
+          "sheet": "03.03",
+          "day": 3,
+          "rows": 12
+        },
+        {
+          "sheet": "04.03",
+          "day": 4,
+          "rows": 12
+        },
+        {
+          "sheet": "05.03",
+          "day": 5,
+          "rows": 12
+        },
+        {
+          "sheet": "06.03",
+          "day": 6,
+          "rows": 12
+        },
+        {
+          "sheet": "07.03",
+          "day": 7,
+          "rows": 12
+        },
+        {
+          "sheet": "08.03",
+          "day": 8,
+          "rows": 12
+        },
+        {
+          "sheet": "09.03",
+          "day": 9,
+          "rows": 12
+        },
+        {
+          "sheet": "10.03",
+          "day": 10,
+          "rows": 12
+        },
+        {
+          "sheet": "11.03",
+          "day": 11,
+          "rows": 12
+        },
+        {
+          "sheet": "12.03",
+          "day": 12,
+          "rows": 12
+        },
+        {
+          "sheet": "13.03",
+          "day": 13,
+          "rows": 12
+        },
+        {
+          "sheet": "14.03",
+          "day": 14,
+          "rows": 12
+        },
+        {
+          "sheet": "15.03",
+          "day": 15,
+          "rows": 12
+        },
+        {
+          "sheet": "16.03",
+          "day": 16,
+          "rows": 12
+        },
+        {
+          "sheet": "17.03",
+          "day": 17,
+          "rows": 12
+        },
+        {
+          "sheet": "18.03",
+          "day": 18,
+          "rows": 12
+        },
+        {
+          "sheet": "19.03",
+          "day": 19,
+          "rows": 12
+        },
+        {
+          "sheet": "20.03",
+          "day": 20,
+          "rows": 12
+        },
+        {
+          "sheet": "21.03",
+          "day": 21,
+          "rows": 12
+        },
+        {
+          "sheet": "22.03",
+          "day": 22,
+          "rows": 12
+        },
+        {
+          "sheet": "23.03",
+          "day": 23,
+          "rows": 12
+        },
+        {
+          "sheet": "24.03",
+          "day": 24,
+          "rows": 12
+        },
+        {
+          "sheet": "25.03",
+          "day": 25,
+          "rows": 12
+        },
+        {
+          "sheet": "26.03",
+          "day": 26,
+          "rows": 12
+        },
+        {
+          "sheet": "27.03",
+          "day": 27,
+          "rows": 12
+        },
+        {
+          "sheet": "28.03",
+          "day": 28,
+          "rows": 12
+        },
+        {
+          "sheet": "29.03",
+          "day": 29,
+          "rows": 12
+        },
+        {
+          "sheet": "30.03",
+          "day": 30,
+          "rows": 12
+        },
+        {
+          "sheet": "31.03",
+          "day": 31,
+          "rows": 12
+        }
+      ]
+    }
+  ],
+  "rows_before_dedup": 5455,
+  "rows": 5455,
+  "start": "2025-01-01 07:00:00",
+  "end": "2026-04-01 05:00:00",
+  "duplicate_timestamps": [],
+  "missing_grid_timestamps": [
+    "2025-09-30 17:00:00",
+    "2025-10-30 17:00:00",
+    "2025-10-31 17:00:00",
+    "2025-11-30 17:00:00",
+    "2025-12-30 17:00:00"
+  ],
+  "field_counts": {
+    "RIVER_LEVEL": 5219,
+    "RW_PUMP_DUTY": 3621,
+    "RW_FLOW": 5444,
+    "RW_NTU": 5454,
+    "RW_CLR": 5454,
+    "RW_PH": 3811,
+    "FILT_NTU": 5455,
+    "CW_WELL_LEVEL": 5453,
+    "CW_PH": 3811,
+    "NTU": 5114,
+    "CW_CLR": 5453,
+    "CL2": 3729,
+    "FRIDE": 1324,
+    "ALUM": 3810,
+    "TW_PUMP_DUTY": 1417,
+    "TW_FLOW": 5439,
+    "ML18_LEVEL": 0,
+    "ML18_FLOW": 0
+  }
+}

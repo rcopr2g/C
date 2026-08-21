@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440">
+<style>text{font-family:sans-serif;font-size:14px}.title{font-size:22px;font-weight:bold}</style>
+<text x="20" y="30" class="title">混合模型多步预测误差</text>
+<line x1="70" y1="60" x2="70" y2="370" stroke="black"/>
+<line x1="70" y1="370" x2="740" y2="370" stroke="black"/>
+<polyline fill="none" stroke="#2F75B5" stroke-width="3" points="70.0,168.1 200.0,143.0 330.0,184.0 460.0,112.2 590.0,109.1 720.0,149.4"/>
+<circle cx="70.0" cy="168.05164873937562" r="5" fill="#2F75B5"/>
+<text x="62.0" y="394">2</text>
+<text x="52.0" y="158.05164873937562">0.147</text>
+<circle cx="200.0" cy="142.96954524684136" r="5" fill="#2F75B5"/>
+<text x="192.0" y="394">4</text>
+<text x="182.0" y="132.96954524684136">0.166</text>
+<circle cx="330.0" cy="183.96290987110632" r="5" fill="#2F75B5"/>
+<text x="322.0" y="394">6</text>
+<text x="312.0" y="173.96290987110632">0.136</text>
+<circle cx="460.0" cy="112.19067789571739" r="5" fill="#2F75B5"/>
+<text x="452.0" y="394">8</text>
+<text x="442.0" y="102.19067789571739">0.188</text>
+<circle cx="590.0" cy="109.13043478260869" r="5" fill="#2F75B5"/>
+<text x="582.0" y="394">10</text>
+<text x="572.0" y="99.13043478260869">0.190</text>
+<circle cx="720.0" cy="149.37498843726024" r="5" fill="#2F75B5"/>
+<text x="712.0" y="394">12</text>
+<text x="702.0" y="139.37498843726024">0.161</text>
+<text x="650" y="420">预测步长(h)</text>
+</svg>

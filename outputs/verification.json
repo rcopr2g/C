@@ -1,0 +1,17 @@
+{
+  "clean_rows_5455": true,
+  "regular_grid_5460": true,
+  "exactly_five_missing_grid_points": true,
+  "february_has_336_rows": true,
+  "february_target_fully_missing": true,
+  "q1_has_36_two_hour_predictions": true,
+  "q2_external_validation_has_372_targets": true,
+  "q3_has_six_validated_horizons": true,
+  "q3_has_39_hourly_predictions": true,
+  "q4_has_90_daily_rows": true,
+  "q4_has_31_march_rows": true,
+  "q4_counts_match_report": true,
+  "q4_proportions_sum_to_one": true,
+  "all_q1_predictions_nonnegative_finite": true,
+  "all_q3_predictions_nonnegative_finite": true
+}

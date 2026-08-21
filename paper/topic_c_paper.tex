@@ -1,0 +1,604 @@
+\documentclass[UTF8,fontset=fandol,zihao=-4]{ctexart}
+
+\usepackage[a4paper,left=2.5cm,right=2.5cm,top=2.6cm,bottom=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{booktabs,array,tabularx,longtable,multirow,threeparttable}
+\usepackage{graphicx,float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{pgfplots}
+\usepackage{tikz}
+\usepackage{setspace}
+
+\pgfplotsset{compat=1.18}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue}
+\captionsetup{font=small,labelsep=quad}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.25}
+\setlist{nosep,leftmargin=2em}
+\renewcommand{\arraystretch}{1.18}
+
+\ctexset{
+  section={format=\zihao{4}\heiti,beforeskip=1.2ex,afterskip=0.8ex},
+  subsection={format=\zihao{-4}\heiti,beforeskip=1.0ex,afterskip=0.5ex},
+  subsubsection={format=\zihao{-4}\bfseries,beforeskip=0.8ex,afterskip=0.4ex}
+}
+
+\pagestyle{fancy}
+\setlength{\headheight}{14.5pt}
+\fancyhf{}
+\fancyhead[C]{\small 自来水厂水质预测与风险评价}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\RMSE}{\operatorname{RMSE}}
+\newcommand{\MAE}{\operatorname{MAE}}
+\newcommand{\Rtwo}{R^2}
+\newcommand{\dif}{\mathop{}\!\mathrm{d}}
+
+\begin{document}
+
+\begin{center}
+  {\zihao{2}\heiti 基于分布滞后与等效水力状态的}\par
+  \vspace{0.4em}
+  {\zihao{2}\heiti 自来水厂水质预测与风险评价}\par
+\end{center}
+
+\vspace{0.8em}
+
+\begin{center}
+\begin{minipage}{0.94\textwidth}
+\zihao{-4}
+\noindent{\heiti 摘要：}
+本文研究一座自来水厂在原水波动和工艺调节条件下的出厂水浊度预测问题。附件共给出2025年1月至2026年3月的运行记录，采样间隔为2小时。数据整理后得到5455条记录，其中2025年缺少5个时点，2026年2月的336个出厂水浊度值全部缺失。针对这一特点，本文没有对2月目标值作插值，而是按时间顺序建模：以2025年12月选参，以2026年1月作外部检验，再预测2月。
+
+对于问题一，建立带多变量滞后项的岭回归，并用K近邻模型作非线性对照。7天块置换结果表明，滤后水浊度是最稳定的首要因素。2月1日、10日、20日三个运行日的出厂水浊度日均预测分别为0.306、0.365、0.263 NTU。对于问题二，采用分布滞后自回归模型描述原水水质、加矾量及流量对滤后水浊度的作用。原水浊度的有效时滞为2.23小时，累计效应为正；pH、加矾量和流量的累计效应置信区间跨过0，说明现有数据不足以辨别其净作用。模型在2026年1月的RMSE为0.221 NTU，$R^2=0.466$。
+
+对于问题三，依据完全混合池质量守恒关系构造等效清水池状态，并与动态、静态两个数据模型组合。结果显示，2--4小时预测采用持久性基线更合适，混合模型在6--12小时上更有优势。对于问题四，以1 NTU为硬阈值，结合最大超标幅度和连续超标时间进行四级分类。2026年前三个月共90个运行日，安全、低风险、中风险和高风险分别为85、1、2、2天；3月12日为高风险，13日为低风险，其余29天为安全。
+
+\vspace{0.4em}
+\noindent{\heiti 关键词：}水质预测；分布滞后；岭回归；质量守恒；风险评价
+\end{minipage}
+\end{center}
+
+\section{问题重述}
+
+自来水厂的生产过程包含取水、混凝、沉淀、过滤、消毒和清水池调节等环节。原水浊度、pH及流量的变化不会立即反映到出厂水，工艺调整也存在数小时的响应过程。题目给出连续15个月、每天12次的监测数据，要求完成以下工作：
+
+\begin{enumerate}[label=\arabic*.]
+  \item 找出影响出厂水浊度的主要因素，说明影响方向，并预测2026年2月1日、10日、20日的浊度；
+  \item 建立原水指标和操作变量到滤后水浊度的动态模型，估计不同输入的时滞；
+  \item 将水力停留机理与数据模型结合，预测未来1--12小时出厂水浊度，并给出三个指定日7时至19时的结果；
+  \item 以1 NTU为统一标准，结合超标幅度和持续时间，对2026年前三个月逐日进行风险分级。
+\end{enumerate}
+
+题目中有两个浊度字段。下文将第二处\texttt{NTU}作为出厂水浊度，将\texttt{R/W NTU}作为原水浊度，\texttt{FILT. NTU}作为滤后水浊度。
+
+\section{数据处理与基本分析}
+
+\subsection{时间轴整理}
+
+2025年工作簿中的日期单元格存在日、月顺序不一致的情况。直接读取日期会把部分相邻运行日排到不同月份。本文以文件月份、日块次序和时刻序列
+\[
+07,09,11,13,15,17,19,21,23,01,03,05
+\]
+重建时间轴，并把01、03、05时归入下一自然日。2026年按工作表名称识别运行日。一个运行日定义为当日07时至次日05时，这与原表的记录方式一致。
+
+重建后的时间范围为2025年1月1日07时至2026年4月1日05时。规则网格应有5460个时点，实际得到5455个，缺少的5个点均发生在2025年9月至12月。模型构造滞后量时使用规则时间戳，而不是简单按表格行号后移。
+
+\subsection{缺失情况}
+
+主要变量的数据质量见表\ref{tab:missing}。2月出厂水浊度整段缺失，是本题与普通回归问题最大的不同。整段缺失不能用相邻值平滑填补，否则会把3月信息泄漏到2月。本文保留2月为空，用1月以前的数据训练后进行外推。
+
+\begin{table}[H]
+\centering
+\caption{主要字段的有效记录数}
+\label{tab:missing}
+\begin{tabular}{lrrl}
+\toprule
+字段 & 有效数 & 缺失率 & 说明\\
+\midrule
+出厂水NTU & 5114 & 6.25\% & 2月336点全空，另有5个网格缺口\\
+滤后水NTU & 5455 & 0 & 全部可用\\
+原水NTU & 5454 & 0.02\% & 分布右偏，建模时取$\log(1+x)$\\
+原水流量 & 5444 & 0.20\% & 少量缺失\\
+原水pH & 3811 & 30.14\% & 数值变化水平较少\\
+ALUM & 3810 & 30.16\% & 5--8月大面积缺失\\
+F/RIDE & 1324 & 75.73\% & 只作辅助筛选\\
+18ML水位、流量 & 0 & 100\% & 不能直接标定停留时间\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+个别月份出现明显高值，例如2025年4月出厂水浊度最大为11.9 NTU，9月最大为9.23 NTU。这些点可能同时包含真实水质事件和记录误差。由于问题四需要识别高风险事件，本文不直接删除高值；对偏态较强的原水指标作对数变换，并用正则化减弱异常点和共线性的影响。
+
+\subsection{训练和检验划分}
+
+时间序列不能随机打乱。本文采用如下划分：2025年1月至11月为初始训练集，2025年12月用于选择正则化参数和组合权重，2026年1月作为外部检验集。参数固定后，再用截至2026年1月的数据重新拟合并预测2月。2026年3月只用于题目要求的风险分类，不参与2月预测模型的调参。
+
+\section{模型假设与符号说明}
+
+\subsection{模型假设}
+
+\begin{enumerate}[label=\arabic*.]
+  \item 采样记录能够代表对应两小时内的运行状态，短时间内未记录的突变不单独讨论；
+  \item 水厂工艺结构在研究期内没有根本改变，月份间差异由季节项和运行变量部分反映；
+  \item 构造条件多步预测时，未来原水和操作变量视为已知运行计划；
+  \item 清水池可用一个非负、守恒的一阶混合状态近似，但其参数只作等效参数解释；
+  \item 超标判断严格使用题目给定的1 NTU限值。
+\end{enumerate}
+
+\subsection{主要符号}
+
+\begin{table}[H]
+\centering
+\caption{主要符号}
+\begin{tabular}{cl}
+\toprule
+符号 & 含义\\
+\midrule
+$y_t$ & 时刻$t$的出厂水浊度\\
+$F_t$ & 时刻$t$的滤后水浊度\\
+$X_{j,t}$ & 第$j$个原水或操作变量\\
+$S_t$ & 等效清水池混合状态\\
+$\ell$ & 离散滞后步数，每步2小时\\
+$d$ & 滤后水进入等效混合状态前的输运延迟\\
+$Q_t$ & 出厂水流量\\
+$A_d$ & 运行日$d$的最大超标幅度\\
+$H_d$ & 运行日$d$的最长连续超标时间\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{问题一：影响因素分析与指定日期预测}
+
+\subsection{分布滞后岭回归}
+
+原水变化经过处理环节后才反映到出厂水，因此对滤后水浊度、原水浊度、原水色度、流量、pH、加矾量、水位等变量构造0--12小时滞后项。同时加入日内和年内周期项。模型写为
+\begin{equation}
+\hat y_t=\beta_0+
+\sum_j\sum_{\ell\in L_j}\beta_{j\ell}g_j(X_{j,t-\ell})
++\bm a^{\mathsf T}\bm s_t,
+\label{eq:q1}
+\end{equation}
+其中$g_j(\cdot)$对原水浊度和色度取$\log(1+x)$，$\bm s_t$包含时刻和季节的正余弦项。相邻滞后变量相关性很强，采用岭估计
+\begin{equation}
+\hat{\bm\beta}
+=\arg\min_{\bm\beta}
+\left\{\sum_t(y_t-\bm x_t^{\mathsf T}\bm\beta)^2
++\lambda\|\bm\beta\|_2^2\right\}.
+\end{equation}
+12月验证选择$\lambda=1000$，说明该问题需要较强收缩。另建立$K=25$的K近邻模型作为非线性对照，最终预测取两个模型各50\%。
+
+\subsection{主要因素及方向}
+
+在1月外部检验集上，把同一因素的全部滞后列整体循环移动7天，再计算误差增量。该做法比逐点随机打乱更能保留日内结构。结果见表\ref{tab:importance}。
+
+\begin{table}[H]
+\centering
+\caption{主要因素的块置换结果}
+\label{tab:importance}
+\begin{tabular}{clrrp{6.3cm}}
+\toprule
+排名 & 因素 & RMSE增量 & 净方向 & 说明\\
+\midrule
+1 & 滤后水浊度 & 0.1104 & 正 & 贡献远大于其他变量，是最稳定的上游信号\\
+2 & 河水水位 & 0.0094 & 正 & 可能反映降雨和水源工况\\
+3 & 原水色度 & 0.0084 & 负 & 为控制过程变量后的净方向，不作因果解释\\
+4 & 矾投加量 & 0.0024 & 正 & 水质变差后加药增加，存在反向因果\\
+5 & 出厂水流量 & 0.0004 & 正 & 增量较弱\\
+6 & 原水流量 & 0.0003 & 正 & 增量较弱\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+原水浊度在纳入滤后水浊度后没有稳定的额外增量。这不表示原水浊度没有作用，而是其影响大部分已经通过滤后水这个中间变量表现出来。加矾量的正系数也不能理解为“多加矾使水变差”，因为实际操作往往是在原水恶化后提高投加量。
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=12.5cm, height=6.5cm,
+  xmin=0, xmax=0.12,
+  xlabel={块置换后的RMSE增量},
+  symbolic y coords={原水流量,出厂水流量,矾投加量,原水色度,河水水位,滤后水浊度},
+  ytick=data,
+  nodes near coords,
+  every node near coord/.append style={font=\small},
+  bar width=7pt,
+  grid=major,
+  axis line style={draw=black}
+]
+\addplot[fill=blue!55] coordinates {
+  (0.0003,原水流量) (0.0004,出厂水流量) (0.0024,矾投加量)
+  (0.0084,原水色度) (0.0094,河水水位) (0.1104,滤后水浊度)};
+\end{axis}
+\end{tikzpicture}
+\caption{问题一主要因素的重要性}
+\end{figure}
+
+\subsection{模型检验}
+
+不同模型在2026年1月的检验结果见表\ref{tab:q1models}。一步持久性模型效果最好，但它必须知道上一时刻的真实出厂水浊度。由于2月目标值全部缺失，2月10日和20日无法使用真实滞后目标，因此指定日期预测采用不依赖目标历史值的静态组合模型。
+
+\begin{table}[H]
+\centering
+\caption{问题一模型在2026年1月的检验结果}
+\label{tab:q1models}
+\begin{tabular}{lrrr}
+\toprule
+模型 & RMSE & MAE & $R^2$\\
+\midrule
+分时均值基线 & 0.2575 & 0.2120 & -0.549\\
+一步持久性基线 & \textbf{0.1017} & \textbf{0.0292} & \textbf{0.758}\\
+分布滞后岭回归 & 0.2312 & 0.1980 & -0.249\\
+K近邻 & 0.2509 & 0.1718 & -0.471\\
+静态组合模型 & 0.2163 & 0.1775 & -0.094\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+静态模型的$R^2$为负，说明1月与训练期存在较明显的分布漂移。因此2月预测不能只给点值。本文以1月组合模型绝对误差的90\%分位数0.273 NTU作为经验区间半宽。
+
+\subsection{指定日期预测}
+
+三个运行日的预测见表\ref{tab:q1pred}。凌晨01、03、05时属于下一自然日，但仍列在前一运行日内。
+
+\begin{table}[H]
+\centering
+\caption{2026年2月指定运行日出厂水浊度预测（NTU）}
+\label{tab:q1pred}
+\begin{tabular}{crrr}
+\toprule
+时刻 & 2月1日 & 2月10日 & 2月20日\\
+\midrule
+07:00 & 0.349 & 0.377 & 0.277\\
+09:00 & 0.360 & 0.388 & 0.289\\
+11:00 & 0.353 & 0.401 & 0.273\\
+13:00 & 0.331 & 0.413 & 0.261\\
+15:00 & 0.333 & 0.381 & 0.304\\
+17:00 & 0.292 & 0.383 & 0.255\\
+19:00 & 0.272 & 0.361 & 0.273\\
+21:00 & 0.266 & 0.344 & 0.271\\
+23:00 & 0.263 & 0.324 & 0.262\\
+次日01:00 & 0.271 & 0.316 & 0.244\\
+次日03:00 & 0.287 & 0.343 & 0.231\\
+次日05:00 & 0.298 & 0.351 & 0.219\\
+\midrule
+日均值 & 0.306 & 0.365 & 0.263\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+三个运行日的点预测均低于1 NTU，但2月没有实测值检验这些预测。因此，这些数值只能作为模型外推结果，不能证明实际出厂水浊度低于1 NTU。
+
+\section{问题二：滤后水动态模型与时滞估计}
+
+\subsection{模型建立}
+
+滤后水浊度具有自相关，同时受原水和操作变量的滞后影响。建立分布滞后自回归模型
+\begin{equation}
+F_t=c+\sum_{k\in\{1,2,3,6\}}\phi_kF_{t-k}
++\sum_{j}\sum_{\ell=0}^{3}\beta_{j\ell}X_{j,t-\ell}
++\bm b^{\mathsf T}\bm s_t+\varepsilon_t,
+\label{eq:q2}
+\end{equation}
+其中$j$依次对应原水浊度、原水pH、ALUM和原水流量。输入滞后为0、2、4、6小时，滤后水自身还加入12小时滞后。模型仍采用岭估计，12月选择$\lambda=0.1$。
+
+以标准化系数绝对值为权重，定义变量$j$的有效时滞
+\begin{equation}
+L_j^{\rm eff}=
+\frac{\sum_{\ell=0}^{3}|\hat\beta_{j\ell}|(2\ell)}
+{\sum_{\ell=0}^{3}|\hat\beta_{j\ell}|}.
+\end{equation}
+为保留时间相关性，采用7天移动块自助法重复120次，计算90\%区间\cite{efron1993}。
+
+\subsection{时滞与效应}
+
+\begin{table}[H]
+\centering
+\caption{输入变量的时滞和累计效应}
+\label{tab:lags}
+\begin{threeparttable}
+\begin{tabular}{lrrr}
+\toprule
+变量 & 峰值时滞/h & 有效时滞/h（90\%区间） & 累计标准化效应（90\%区间）\\
+\midrule
+原水浊度 & 0 & 2.23（1.65, 3.71） & 0.0202（0.0125, 0.0335）\\
+原水pH & 4 & 3.36（1.90, 3.96） & 0.0009（-0.0013, 0.0034）\\
+ALUM & 4 & 3.24（2.12, 4.21） & 0.0083（-0.0046, 0.0152）\\
+原水流量 & 6 & 3.49（2.55, 4.08） & -0.00003（-0.0062, 0.0070）\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\small
+\item 有效时滞由系数绝对值加权；累计效应区间跨0时，不认为净作用已经确定。
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+原水浊度的累计效应区间完全大于0，且有效时滞约为2.23小时，是四个输入中较可靠的结论。pH、ALUM和原水流量的累计效应区间均跨0。流量的滞后系数绝对值分布较稳定，所以有效时滞区间较窄；但这些系数正负相抵，累计效应接近0。判断作用是否明确，应看累计效应区间是否跨0。
+
+在2026年1月372个点上，模型得到
+\[
+\RMSE=0.2206,\qquad \MAE=0.0763,\qquad R^2=0.466.
+\]
+RMSE明显高于MAE，说明平方误差受少数滤后水高值影响较大，普通工况下的典型误差要小一些。
+
+\section{问题三：机理--数据混合预测}
+
+\subsection{等效水力状态}
+
+清水池的作用不是简单的固定延迟，而是对进入水体进行混合和缓冲。附件中的18ML水位、流量列全部为空，无法用容积和流量直接计算真实停留时间。本文采用一阶完全混合状态近似：
+\begin{equation}
+S_t=a_tS_{t-1}+(1-a_t)F_{t-d},
+\qquad a_t=\alpha^{Q_t/\widetilde Q},
+\label{eq:tank}
+\end{equation}
+其中$\widetilde Q$为训练期出厂流量中位数。式\eqref{eq:tank}中两个权重非负且和为1，满足离散混合质量守恒。该结构相当于完全混合反应器的离散形式\cite{levenspiel1999}。
+
+在状态$S_t$基础上，分别建立动态分支和静态分支：
+\begin{align}
+\hat y_t^{\rm dyn}&=g_{\rm dyn}(y_{t-1:t-6},S_t,F_t,\bm X_t),\\
+\hat y_t^{\rm stat}&=g_{\rm stat}(S_t,F_t,\bm X_t),\\
+\hat y_t&=w\hat y_t^{\rm dyn}+(1-w)\hat y_t^{\rm stat}.
+\end{align}
+动态分支反映短期惯性，静态分支避免长时间递推后完全依赖自身预测。12月验证得到$\alpha=0.97$，显式输运延迟$d=4$个步长，即8小时，动态分支权重$w=0.75$。对应慢状态时间常数为
+\[
+\tau=-\frac{2}{\ln\alpha}=65.66\ \text{h},
+\]
+加上显式延迟后等效记忆约73.66小时。该值位于候选范围上缘，主要吸收未观测水池状态和跨日工况，不能当作现场真实水力停留时间。
+
+\subsection{多步预测检验}
+
+每隔6小时在1月设置一个预测原点，预测未来2--12小时。未来操作输入按已知运行计划处理，但不使用未来出厂水浊度。结果见表\ref{tab:q3val}和图\ref{fig:q3val}。
+
+\begin{table}[H]
+\centering
+\caption{混合模型与持久性基线的多步预测结果}
+\label{tab:q3val}
+\begin{tabular}{rrrrrr}
+\toprule
+步长/h & 混合RMSE & 混合MAE & 混合$R^2$ & 持久性RMSE & RMSE改善\\
+\midrule
+2  & 0.147 & 0.085 & 0.544 & 0.074 & -0.073\\
+4  & 0.166 & 0.119 & 0.376 & 0.137 & -0.028\\
+6  & 0.136 & 0.123 & 0.502 & 0.187 & 0.052\\
+8  & 0.188 & 0.149 & 0.261 & 0.223 & 0.035\\
+10 & 0.190 & 0.156 & 0.181 & 0.247 & 0.057\\
+12 & 0.161 & 0.150 & 0.303 & 0.241 & 0.080\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=12cm,height=7cm,
+  xlabel={预测步长/h},ylabel={RMSE/NTU},
+  xmin=2,xmax=12,xtick={2,4,6,8,10,12},
+  ymin=0,ymax=0.28,grid=major,
+  legend pos=north west
+]
+\addplot[blue,thick,mark=*] coordinates {(2,0.147)(4,0.166)(6,0.136)(8,0.188)(10,0.190)(12,0.161)};
+\addlegendentry{混合模型}
+\addplot[red!75!black,thick,mark=square*] coordinates {(2,0.074)(4,0.137)(6,0.187)(8,0.223)(10,0.247)(12,0.241)};
+\addlegendentry{持久性基线}
+\end{axis}
+\end{tikzpicture}
+\caption{不同预测步长的RMSE比较}
+\label{fig:q3val}
+\end{figure}
+
+2--4小时内，最近一次实测值本身就是很强的预测，混合模型没有优势；从6小时开始，持久性误差随步长增加，而混合模型开始受益于滤后水和运行变量。实际使用时可按步长切换：2--4小时使用持久性校正，6--12小时使用混合模型。
+
+若从1月初开始整月开环、不再接收任何真实NTU，混合模型的RMSE为0.204，$R^2=0.026$。这比短期滚动预测困难，也更接近2月整段目标缺失的情形。
+
+\subsection{指定时段结果}
+
+原始数据每2小时采样一次。表\ref{tab:q3pred}列出原始网格上的结果；8、10、12、14、16、18时采用相邻状态线性插值，完整逐小时表放在电子结果表中。1月外部误差给出的90\%经验半宽为0.264 NTU。
+
+\begin{table}[H]
+\centering
+\caption{指定日7时至19时混合模型预测（NTU）}
+\label{tab:q3pred}
+\begin{tabular}{crrr}
+\toprule
+时刻 & 2月1日 & 2月10日 & 2月20日\\
+\midrule
+07:00 & 0.347 & 0.461 & 0.276\\
+09:00 & 0.418 & 0.464 & 0.272\\
+11:00 & 0.400 & 0.482 & 0.289\\
+13:00 & 0.393 & 0.512 & 0.329\\
+15:00 & 0.389 & 0.532 & 0.421\\
+17:00 & 0.340 & 0.547 & 0.412\\
+19:00 & 0.335 & 0.550 & 0.393\\
+\midrule
+7--19时均值 & 0.377 & 0.507 & 0.342\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+三个时段的点预测和90\%上界均低于1 NTU。这里的“上界低于1”只表示模型在给定工况下没有发出超标预警，并不等价于2月已经取得合格实测值。
+
+\subsection{敏感性分析}
+
+在三个指定日从07时开始对输入持续扰动6小时，先通过问题二模型传播到滤后水，再进入混合状态。表\ref{tab:sense}给出未来12小时预测的最大绝对变化。
+
+\begin{table}[H]
+\centering
+\caption{输入扰动引起的未来12小时最大NTU变化}
+\label{tab:sense}
+\begin{tabular}{lrrr}
+\toprule
+情景 & 2月1日 & 2月10日 & 2月20日\\
+\midrule
+原水浊度增加50\% & 0.0150 & 0.0139 & 0.0152\\
+ALUM增加10\% & 0.0377 & 0.0377 & 0.0314\\
+ALUM减少10\% & 0.0377 & 0.0377 & 0.0314\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+模型中ALUM增加对应正向变化，减少对应负向变化。由于加药具有响应性，且ALUM缺失较多，这只是局部预测敏感性，不能据此给出加药控制方向。
+
+\section{问题四：水质风险评价}
+
+\subsection{风险指标与分级}
+
+对运行日$d$定义最大超标幅度、最长连续超标时间和累计超标时间：
+\begin{align}
+A_d&=\max_t(y_{d,t}-1)_+,\\
+H_d&=2\max\{\text{连续超标采样点数}\},\\
+T_d&=2\#\{t:y_{d,t}>1\}.
+\end{align}
+按照题目给出的1 NTU硬阈值\cite{gb5749}，设置表\ref{tab:riskrule}中的四级规则。多个条件冲突时取较高等级。
+
+\begin{table}[H]
+\centering
+\caption{水质风险分级规则}
+\label{tab:riskrule}
+\begin{tabular}{lp{10.5cm}}
+\toprule
+等级 & 判据\\
+\midrule
+安全 & 日最大NTU不超过1\\
+低风险 & $0<A_d\le 0.20$，且$H_d\le4$小时\\
+中风险 & 未达到高风险，且$A_d\le0.50$、$H_d\le8$小时\\
+高风险 & $A_d>0.50$或$H_d>8$小时\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{前三个月风险结果}
+
+1月和3月使用实测值，2月使用混合模型点预测。2月另计算“90\%上界保守等级”，用于说明预测不确定性。总体结果如表\ref{tab:riskshare}。
+
+\begin{table}[H]
+\centering
+\caption{2026年1--3月风险等级占比}
+\label{tab:riskshare}
+\begin{tabular}{lrr}
+\toprule
+等级 & 天数 & 占90天比例\\
+\midrule
+安全 & 85 & 94.44\%\\
+低风险 & 1 & 1.11\%\\
+中风险 & 2 & 2.22\%\\
+高风险 & 2 & 2.22\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, width=10.5cm,height=6.3cm,
+  symbolic x coords={安全,低风险,中风险,高风险},xtick=data,
+  ylabel={天数},ymin=0,ymax=92,
+  nodes near coords,bar width=20pt,grid=major
+]
+\addplot[fill=teal!55] coordinates {(安全,85)(低风险,1)(中风险,2)(高风险,2)};
+\end{axis}
+\end{tikzpicture}
+\caption{2026年前三个月风险天数}
+\end{figure}
+
+所有非安全运行日列于表\ref{tab:nonsafe}。2月26日属于模型预测的中风险日，其90\%上界对应高风险，实际是否超标仍需现场记录确认。
+
+\begin{table}[H]
+\centering
+\caption{非安全运行日}
+\label{tab:nonsafe}
+\begin{tabular}{clrrrrl}
+\toprule
+日期 & 来源 & 最大NTU & 超标幅度 & 累计/h & 最长/h & 等级\\
+\midrule
+1月10日 & 实测 & 2.15 & 1.15 & 8 & 8 & 高风险\\
+1月15日 & 实测 & 1.37 & 0.37 & 4 & 4 & 中风险\\
+2月26日 & 预测 & 1.446 & 0.446 & 4 & 4 & 中风险\\
+3月12日 & 实测 & 1.55 & 0.55 & 6 & 4 & 高风险\\
+3月13日 & 实测 & 1.09 & 0.09 & 2 & 2 & 低风险\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+3月的具体分类为：3月1--11日安全，12日高风险，13日低风险，14--31日安全。因此3月共29个安全日、1个低风险日和1个高风险日。
+
+\section{模型评价与改进}
+
+\subsection{模型优点}
+
+\begin{enumerate}[label=\arabic*.]
+  \item 按运行日重建跨午夜时间戳，避免把01--05时放错日期；
+  \item 训练、选参和外部检验严格按时间分开，没有随机打乱时间序列；
+  \item 问题一比较了持久性、线性和非线性模型，没有只报告复杂模型；
+  \item 问题二用块自助法同时给出时滞和效应区间，能区分“时滞存在”和“净效应显著”；
+  \item 问题三的状态更新满足非负和质量守恒，长时间递推时又有静态分支抑制漂移；
+  \item 风险规则只依赖明确阈值、幅度和时间，可逐日复算。
+\end{enumerate}
+
+\subsection{不足与改进方向}
+
+\begin{enumerate}[label=\arabic*.]
+  \item 2月出厂NTU整段缺失，指定日期预测无法用当月真值检验。可在后续取得化验记录后进行真正的盲测复核；
+  \item pH、ALUM和F/RIDE缺失较多，且操作变量受水质状态反向影响。后续应分开记录操作设定值和实际反馈值；
+  \item 18ML水位和流量完全缺失，当前73.66小时只能解释为等效记忆。若补充有效容积、进出流量或示踪试验，可换成有物理含义的停留时间分布；
+  \item 每2小时采样一次，奇数小时结果来自状态插值。若要稳定评价1小时预测，应提高在线仪表采样频率；
+  \item 不同月份的均值和波动范围差异明显。实际部署时应按月滚动更新参数，并监测输入分布漂移。
+\end{enumerate}
+
+\section{结论}
+
+本文从同一条重建后的时间轴出发，完成了四个问题。滤后水浊度是出厂水浊度最稳定的上游预测因素；原水浊度对滤后水的正向作用及约2.23小时有效时滞能够被数据识别。pH、加矾量和流量的净效应尚不稳定，不能据此直接制定控制策略。
+
+短期预测中，持久性模型在2--4小时仍然最有竞争力；混合模型从6小时开始表现出优势。因此较实际的方案不是用一个模型覆盖全部步长，而是根据预测范围切换。三个指定日7--19时的点预测均低于1 NTU，但2月没有目标真值，必须保留外推不确定性。
+
+风险评价显示，2026年前三个月安全日占94.44\%。3月12日为高风险，13日为低风险，其余29天安全。对于2月26日的预测中风险，应结合现场化验和运行日志进一步核实。
+
+\begin{thebibliography}{99}
+\bibitem{gb5749}
+国家市场监督管理总局, 国家标准化管理委员会. GB 5749--2022 生活饮用水卫生标准[S]. 北京: 中国标准出版社, 2022.
+
+\bibitem{hoerl1970}
+Hoerl A E, Kennard R W. Ridge regression: Biased estimation for nonorthogonal problems[J]. Technometrics, 1970, 12(1): 55--67.
+
+\bibitem{hyndman2021}
+Hyndman R J, Athanasopoulos G. Forecasting: Principles and Practice[M]. 3rd ed. Melbourne: OTexts, 2021.
+
+\bibitem{efron1993}
+Efron B, Tibshirani R J. An Introduction to the Bootstrap[M]. New York: Chapman \& Hall, 1993.
+
+\bibitem{levenspiel1999}
+Levenspiel O. Chemical Reaction Engineering[M]. 3rd ed. New York: Wiley, 1999.
+\end{thebibliography}
+
+\appendix
+\section{误差指标}
+
+模型统一采用以下指标：
+\begin{align}
+\RMSE&=\sqrt{\frac{1}{n}\sum_{i=1}^n(y_i-\hat y_i)^2},\\
+\MAE&=\frac{1}{n}\sum_{i=1}^n|y_i-\hat y_i|,\\
+R^2&=1-\frac{\sum_i(y_i-\hat y_i)^2}{\sum_i(y_i-\bar y)^2}.
+\end{align}
+当$R^2<0$时，模型在该检验段上还不如直接使用检验段均值。这一数值在本文中没有被省略。
+
+\section{电子附件说明}
+
+完整电子结果包括：
+\begin{enumerate}[label=\arabic*.]
+  \item \texttt{C\_水质预测与风险结果.xlsx}：四问完整表格，共17个工作表；
+  \item \texttt{C\_Q1\_指定日期预测.csv}：问题一36个两小时时点；
+  \item \texttt{C\_Q3\_指定时段预测.csv}：问题三39个逐小时时点；
+  \item \texttt{C\_Q4\_三月风险分类.csv}：3月31个运行日；
+  \item \texttt{analyze\_topic\_c.py}：从原始工作簿到结果文件的完整计算程序。
+\end{enumerate}
+
+\end{document}

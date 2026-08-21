@@ -1,0 +1,3122 @@
+{
+  "data": {
+    "files": [
+      {
+        "file": "JBALB_Jan2025.xlsx",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Feb2025.xlsx",
+        "valid_rows": 336,
+        "operational_days": 28,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Mar2025.xlsx",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Apr2025.xlsx",
+        "valid_rows": 360,
+        "operational_days": 30,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_May2025.xlsx",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "mapped_columns": [
+          "CW_CLR",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "NTU",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "TW_FLOW"
+        ]
+      },
+      {
+        "file": "JBALB_Jun2025.xlsx",
+        "valid_rows": 360,
+        "operational_days": 30,
+        "mapped_columns": [
+          "CW_CLR",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "NTU",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "TW_FLOW"
+        ]
+      },
+      {
+        "file": "JBALB_July2025.xlsx",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "mapped_columns": [
+          "CW_CLR",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "NTU",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "TW_FLOW"
+        ]
+      },
+      {
+        "file": "JBALB_Aug2025.xlsx",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "mapped_columns": [
+          "CW_CLR",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "NTU",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "TW_FLOW"
+        ]
+      },
+      {
+        "file": "JBALB_Sep2025.xlsx",
+        "valid_rows": 359,
+        "operational_days": 30,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Oct2025.xlsx",
+        "valid_rows": 370,
+        "operational_days": 31,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Nov2025.xlsx",
+        "valid_rows": 359,
+        "operational_days": 30,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "JBALB_Dec2025.xlsx",
+        "valid_rows": 371,
+        "operational_days": 31,
+        "mapped_columns": [
+          "ALUM",
+          "CL2",
+          "CW_CLR",
+          "CW_PH",
+          "CW_WELL_LEVEL",
+          "FILT_NTU",
+          "FRIDE",
+          "ML18_FLOW",
+          "ML18_LEVEL",
+          "NTU",
+          "REMARKS",
+          "RIVER_LEVEL",
+          "RW_CLR",
+          "RW_FLOW",
+          "RW_NTU",
+          "RW_PH",
+          "RW_PUMP_DUTY",
+          "TW_FLOW",
+          "TW_PUMP_DUTY"
+        ]
+      },
+      {
+        "file": "2026-01.xls",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "sheet_rows": [
+          {
+            "sheet": "01.01",
+            "day": 1,
+            "rows": 12
+          },
+          {
+            "sheet": "02.01",
+            "day": 2,
+            "rows": 12
+          },
+          {
+            "sheet": "03.01",
+            "day": 3,
+            "rows": 12
+          },
+          {
+            "sheet": "04.01",
+            "day": 4,
+            "rows": 12
+          },
+          {
+            "sheet": "05.01",
+            "day": 5,
+            "rows": 12
+          },
+          {
+            "sheet": "06.01",
+            "day": 6,
+            "rows": 12
+          },
+          {
+            "sheet": "07.01",
+            "day": 7,
+            "rows": 12
+          },
+          {
+            "sheet": "08.01",
+            "day": 8,
+            "rows": 12
+          },
+          {
+            "sheet": "09.01",
+            "day": 9,
+            "rows": 12
+          },
+          {
+            "sheet": "10.01",
+            "day": 10,
+            "rows": 12
+          },
+          {
+            "sheet": "11.01",
+            "day": 11,
+            "rows": 12
+          },
+          {
+            "sheet": "12.01",
+            "day": 12,
+            "rows": 12
+          },
+          {
+            "sheet": "13.01",
+            "day": 13,
+            "rows": 12
+          },
+          {
+            "sheet": "14.01",
+            "day": 14,
+            "rows": 12
+          },
+          {
+            "sheet": "15.01",
+            "day": 15,
+            "rows": 12
+          },
+          {
+            "sheet": "16.01",
+            "day": 16,
+            "rows": 12
+          },
+          {
+            "sheet": "17.01",
+            "day": 17,
+            "rows": 12
+          },
+          {
+            "sheet": "18.01",
+            "day": 18,
+            "rows": 12
+          },
+          {
+            "sheet": "19.01",
+            "day": 19,
+            "rows": 12
+          },
+          {
+            "sheet": "20.01",
+            "day": 20,
+            "rows": 12
+          },
+          {
+            "sheet": "21.01",
+            "day": 21,
+            "rows": 12
+          },
+          {
+            "sheet": "22.01",
+            "day": 22,
+            "rows": 12
+          },
+          {
+            "sheet": "23.01",
+            "day": 23,
+            "rows": 12
+          },
+          {
+            "sheet": "24.01",
+            "day": 24,
+            "rows": 12
+          },
+          {
+            "sheet": "25.01",
+            "day": 25,
+            "rows": 12
+          },
+          {
+            "sheet": "26.01",
+            "day": 26,
+            "rows": 12
+          },
+          {
+            "sheet": "27.01",
+            "day": 27,
+            "rows": 12
+          },
+          {
+            "sheet": "28.01",
+            "day": 28,
+            "rows": 12
+          },
+          {
+            "sheet": "29.01",
+            "day": 29,
+            "rows": 12
+          },
+          {
+            "sheet": "30.01",
+            "day": 30,
+            "rows": 12
+          },
+          {
+            "sheet": "31.01",
+            "day": 31,
+            "rows": 12
+          }
+        ]
+      },
+      {
+        "file": "2026-02.xls",
+        "valid_rows": 336,
+        "operational_days": 28,
+        "sheet_rows": [
+          {
+            "sheet": "01.02",
+            "day": 1,
+            "rows": 12
+          },
+          {
+            "sheet": "02.02",
+            "day": 2,
+            "rows": 12
+          },
+          {
+            "sheet": "03.02",
+            "day": 3,
+            "rows": 12
+          },
+          {
+            "sheet": "04.02",
+            "day": 4,
+            "rows": 12
+          },
+          {
+            "sheet": "05.02",
+            "day": 5,
+            "rows": 12
+          },
+          {
+            "sheet": "06.02",
+            "day": 6,
+            "rows": 12
+          },
+          {
+            "sheet": "07.02",
+            "day": 7,
+            "rows": 12
+          },
+          {
+            "sheet": "08.02",
+            "day": 8,
+            "rows": 12
+          },
+          {
+            "sheet": "09.02",
+            "day": 9,
+            "rows": 12
+          },
+          {
+            "sheet": "10.02",
+            "day": 10,
+            "rows": 12
+          },
+          {
+            "sheet": "11.02",
+            "day": 11,
+            "rows": 12
+          },
+          {
+            "sheet": "12.02",
+            "day": 12,
+            "rows": 12
+          },
+          {
+            "sheet": "13.02",
+            "day": 13,
+            "rows": 12
+          },
+          {
+            "sheet": "14.02",
+            "day": 14,
+            "rows": 12
+          },
+          {
+            "sheet": "15.02",
+            "day": 15,
+            "rows": 12
+          },
+          {
+            "sheet": "16.02",
+            "day": 16,
+            "rows": 12
+          },
+          {
+            "sheet": "17.02",
+            "day": 17,
+            "rows": 12
+          },
+          {
+            "sheet": "18.02",
+            "day": 18,
+            "rows": 12
+          },
+          {
+            "sheet": "19.02",
+            "day": 19,
+            "rows": 12
+          },
+          {
+            "sheet": "20.02",
+            "day": 20,
+            "rows": 12
+          },
+          {
+            "sheet": "21.02",
+            "day": 21,
+            "rows": 12
+          },
+          {
+            "sheet": "22.02",
+            "day": 22,
+            "rows": 12
+          },
+          {
+            "sheet": "23.02",
+            "day": 23,
+            "rows": 12
+          },
+          {
+            "sheet": "24.02",
+            "day": 24,
+            "rows": 12
+          },
+          {
+            "sheet": "25.02",
+            "day": 25,
+            "rows": 12
+          },
+          {
+            "sheet": "26.02",
+            "day": 26,
+            "rows": 12
+          },
+          {
+            "sheet": "27.02",
+            "day": 27,
+            "rows": 12
+          },
+          {
+            "sheet": "28.02",
+            "day": 28,
+            "rows": 12
+          }
+        ]
+      },
+      {
+        "file": "2026-03.xls",
+        "valid_rows": 372,
+        "operational_days": 31,
+        "sheet_rows": [
+          {
+            "sheet": "01.03",
+            "day": 1,
+            "rows": 12
+          },
+          {
+            "sheet": "02.03",
+            "day": 2,
+            "rows": 12
+          },
+          {
+            "sheet": "03.03",
+            "day": 3,
+            "rows": 12
+          },
+          {
+            "sheet": "04.03",
+            "day": 4,
+            "rows": 12
+          },
+          {
+            "sheet": "05.03",
+            "day": 5,
+            "rows": 12
+          },
+          {
+            "sheet": "06.03",
+            "day": 6,
+            "rows": 12
+          },
+          {
+            "sheet": "07.03",
+            "day": 7,
+            "rows": 12
+          },
+          {
+            "sheet": "08.03",
+            "day": 8,
+            "rows": 12
+          },
+          {
+            "sheet": "09.03",
+            "day": 9,
+            "rows": 12
+          },
+          {
+            "sheet": "10.03",
+            "day": 10,
+            "rows": 12
+          },
+          {
+            "sheet": "11.03",
+            "day": 11,
+            "rows": 12
+          },
+          {
+            "sheet": "12.03",
+            "day": 12,
+            "rows": 12
+          },
+          {
+            "sheet": "13.03",
+            "day": 13,
+            "rows": 12
+          },
+          {
+            "sheet": "14.03",
+            "day": 14,
+            "rows": 12
+          },
+          {
+            "sheet": "15.03",
+            "day": 15,
+            "rows": 12
+          },
+          {
+            "sheet": "16.03",
+            "day": 16,
+            "rows": 12
+          },
+          {
+            "sheet": "17.03",
+            "day": 17,
+            "rows": 12
+          },
+          {
+            "sheet": "18.03",
+            "day": 18,
+            "rows": 12
+          },
+          {
+            "sheet": "19.03",
+            "day": 19,
+            "rows": 12
+          },
+          {
+            "sheet": "20.03",
+            "day": 20,
+            "rows": 12
+          },
+          {
+            "sheet": "21.03",
+            "day": 21,
+            "rows": 12
+          },
+          {
+            "sheet": "22.03",
+            "day": 22,
+            "rows": 12
+          },
+          {
+            "sheet": "23.03",
+            "day": 23,
+            "rows": 12
+          },
+          {
+            "sheet": "24.03",
+            "day": 24,
+            "rows": 12
+          },
+          {
+            "sheet": "25.03",
+            "day": 25,
+            "rows": 12
+          },
+          {
+            "sheet": "26.03",
+            "day": 26,
+            "rows": 12
+          },
+          {
+            "sheet": "27.03",
+            "day": 27,
+            "rows": 12
+          },
+          {
+            "sheet": "28.03",
+            "day": 28,
+            "rows": 12
+          },
+          {
+            "sheet": "29.03",
+            "day": 29,
+            "rows": 12
+          },
+          {
+            "sheet": "30.03",
+            "day": 30,
+            "rows": 12
+          },
+          {
+            "sheet": "31.03",
+            "day": 31,
+            "rows": 12
+          }
+        ]
+      }
+    ],
+    "rows_before_dedup": 5455,
+    "rows": 5455,
+    "start": "2025-01-01 07:00:00",
+    "end": "2026-04-01 05:00:00",
+    "duplicate_timestamps": [],
+    "missing_grid_timestamps": [
+      "2025-09-30 17:00:00",
+      "2025-10-30 17:00:00",
+      "2025-10-31 17:00:00",
+      "2025-11-30 17:00:00",
+      "2025-12-30 17:00:00"
+    ],
+    "field_counts": {
+      "RIVER_LEVEL": 5219,
+      "RW_PUMP_DUTY": 3621,
+      "RW_FLOW": 5444,
+      "RW_NTU": 5454,
+      "RW_CLR": 5454,
+      "RW_PH": 3811,
+      "FILT_NTU": 5455,
+      "CW_WELL_LEVEL": 5453,
+      "CW_PH": 3811,
+      "NTU": 5114,
+      "CW_CLR": 5453,
+      "CL2": 3729,
+      "FRIDE": 1324,
+      "ALUM": 3810,
+      "TW_PUMP_DUTY": 1417,
+      "TW_FLOW": 5439,
+      "ML18_LEVEL": 0,
+      "ML18_FLOW": 0
+    }
+  },
+  "q1": {
+    "alpha": 1000.0,
+    "ensemble_weight": 0.5,
+    "comparison": [
+      {
+        "model": "分时均值基线",
+        "n": 372,
+        "RMSE": 0.2574985474437458,
+        "MAE": 0.21200714562908,
+        "R2": -0.5494194705003845
+      },
+      {
+        "model": "一步持久性基线",
+        "n": 372,
+        "RMSE": 0.10167547996349194,
+        "MAE": 0.02922043010752689,
+        "R2": 0.7584250465706261
+      },
+      {
+        "model": "正则分布滞后回归",
+        "n": 372,
+        "RMSE": 0.2312325486716698,
+        "MAE": 0.19800731383027723,
+        "R2": -0.24944566394831158
+      },
+      {
+        "model": "非线性K近邻",
+        "n": 372,
+        "RMSE": 0.25087314258023274,
+        "MAE": 0.17180357176877675,
+        "R2": -0.4707124953425712
+      },
+      {
+        "model": "静态集成模型",
+        "n": 372,
+        "RMSE": 0.21633113894007286,
+        "MAE": 0.1775330210965985,
+        "R2": -0.09359751733565713
+      }
+    ],
+    "importance": [
+      {
+        "factor": "滤后浊度",
+        "rmse_increase": 0.11044854959637085,
+        "direction": "正向",
+        "standardized_effect": 0.4540853110710541
+      },
+      {
+        "factor": "河水水位",
+        "rmse_increase": 0.00938545462216489,
+        "direction": "正向",
+        "standardized_effect": 0.03406117418293074
+      },
+      {
+        "factor": "原水色度",
+        "rmse_increase": 0.008382428830478933,
+        "direction": "负向",
+        "standardized_effect": -0.048286762620484064
+      },
+      {
+        "factor": "矾投加量",
+        "rmse_increase": 0.002362769790476643,
+        "direction": "正向",
+        "standardized_effect": 0.035814978179723664
+      },
+      {
+        "factor": "出厂水流量",
+        "rmse_increase": 0.0004440838933018887,
+        "direction": "正向",
+        "standardized_effect": 0.020160596333618587
+      },
+      {
+        "factor": "原水流量",
+        "rmse_increase": 0.00032279237988649956,
+        "direction": "正向",
+        "standardized_effect": 0.011561941865278536
+      },
+      {
+        "factor": "原水pH",
+        "rmse_increase": 0.0,
+        "direction": "负向",
+        "standardized_effect": -0.03542169088292253
+      },
+      {
+        "factor": "矾投加流量",
+        "rmse_increase": 0.0,
+        "direction": "正向",
+        "standardized_effect": 0.002455897986397142
+      },
+      {
+        "factor": "清水池水位",
+        "rmse_increase": -1.6114313894421972e-05,
+        "direction": "负向",
+        "standardized_effect": -0.0055303470626274585
+      },
+      {
+        "factor": "出厂pH",
+        "rmse_increase": -2.011159522896655e-05,
+        "direction": "正向",
+        "standardized_effect": 0.0010964392169368984
+      },
+      {
+        "factor": "时间季节",
+        "rmse_increase": -0.00046113579925954884,
+        "direction": "负向",
+        "standardized_effect": -0.03764437714002982
+      },
+      {
+        "factor": "原水浊度",
+        "rmse_increase": -0.0006206225601973203,
+        "direction": "负向",
+        "standardized_effect": -0.009967357928206556
+      },
+      {
+        "factor": "余氯",
+        "rmse_increase": -0.004191717992748284,
+        "direction": "负向",
+        "standardized_effect": -0.040849277144424344
+      }
+    ],
+    "interval_abs_error_q90": 0.2726537925420512,
+    "specified_rows": [
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 07:00:00",
+        "prediction": 0.34942725281643144,
+        "lower90": 0.07677346027438026,
+        "upper90": 0.6220810453584826,
+        "ridge": 0.40938291445194,
+        "knn": 0.28947159118092286
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 09:00:00",
+        "prediction": 0.35961979829403734,
+        "lower90": 0.08696600575198615,
+        "upper90": 0.6322735908360886,
+        "ridge": 0.39908482219893016,
+        "knn": 0.3201547743891446
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 11:00:00",
+        "prediction": 0.3531089739095607,
+        "lower90": 0.08045518136750951,
+        "upper90": 0.6257627664516119,
+        "ridge": 0.3826870262393744,
+        "knn": 0.323530921579747
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 13:00:00",
+        "prediction": 0.3309388113910241,
+        "lower90": 0.058285018848972914,
+        "upper90": 0.6035926039330752,
+        "ridge": 0.3399771055534505,
+        "knn": 0.3219005172285977
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 15:00:00",
+        "prediction": 0.3325087382062394,
+        "lower90": 0.0598549456641882,
+        "upper90": 0.6051625307482906,
+        "ridge": 0.33420752927869923,
+        "knn": 0.33080994713377954
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 17:00:00",
+        "prediction": 0.29187177804831227,
+        "lower90": 0.01921798550626108,
+        "upper90": 0.5645255705903635,
+        "ridge": 0.27572293769933875,
+        "knn": 0.3080206183972858
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 19:00:00",
+        "prediction": 0.27181330654627645,
+        "lower90": 0.0,
+        "upper90": 0.5444670990883276,
+        "ridge": 0.24958414579697033,
+        "knn": 0.29404246729558253
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 21:00:00",
+        "prediction": 0.2655015755014546,
+        "lower90": 0.0,
+        "upper90": 0.5381553680435058,
+        "ridge": 0.21616709391245073,
+        "knn": 0.3148360570904584
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 23:00:00",
+        "prediction": 0.26296743660569577,
+        "lower90": 0.0,
+        "upper90": 0.5356212291477469,
+        "ridge": 0.21832433521942207,
+        "knn": 0.3076105379919694
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-02 01:00:00",
+        "prediction": 0.27108661127492617,
+        "lower90": 0.0,
+        "upper90": 0.5437404038169773,
+        "ridge": 0.23467071262261074,
+        "knn": 0.3075025099272416
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-02 03:00:00",
+        "prediction": 0.287292792999554,
+        "lower90": 0.014639000457502827,
+        "upper90": 0.5599465855416053,
+        "ridge": 0.2642268882741041,
+        "knn": 0.31035869772500385
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-02 05:00:00",
+        "prediction": 0.2979417387353432,
+        "lower90": 0.025287946193292,
+        "upper90": 0.5705955312773944,
+        "ridge": 0.2857536723912771,
+        "knn": 0.3101298050794093
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 07:00:00",
+        "prediction": 0.3774065860962935,
+        "lower90": 0.10475279355424233,
+        "upper90": 0.6500603786383448,
+        "ridge": 0.48771914326671384,
+        "knn": 0.26709402892587325
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 09:00:00",
+        "prediction": 0.3883739926370634,
+        "lower90": 0.11572020009501222,
+        "upper90": 0.6610277851791146,
+        "ridge": 0.5058717828599425,
+        "knn": 0.27087620241418436
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 11:00:00",
+        "prediction": 0.4013780473001678,
+        "lower90": 0.1287242547581166,
+        "upper90": 0.6740318398422189,
+        "ridge": 0.5248381383691655,
+        "knn": 0.2779179562311701
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 13:00:00",
+        "prediction": 0.41342623137562207,
+        "lower90": 0.14077243883357088,
+        "upper90": 0.6860800239176732,
+        "ridge": 0.5519756017454094,
+        "knn": 0.27487686100583475
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 15:00:00",
+        "prediction": 0.38067993536765055,
+        "lower90": 0.10802614282559936,
+        "upper90": 0.6533337279097018,
+        "ridge": 0.49524035370474223,
+        "knn": 0.2661195170305588
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 17:00:00",
+        "prediction": 0.3826853332340533,
+        "lower90": 0.1100315406920021,
+        "upper90": 0.6553391257761045,
+        "ridge": 0.5001639452997855,
+        "knn": 0.26520672116832117
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 19:00:00",
+        "prediction": 0.36055458798707374,
+        "lower90": 0.08790079544502255,
+        "upper90": 0.6332083805291249,
+        "ridge": 0.4648106989693351,
+        "knn": 0.25629847700481245
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 21:00:00",
+        "prediction": 0.34409018150300785,
+        "lower90": 0.07143638896095666,
+        "upper90": 0.6167439740450591,
+        "ridge": 0.4286858973742686,
+        "knn": 0.2594944656317471
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 23:00:00",
+        "prediction": 0.32448916370344816,
+        "lower90": 0.05183537116139697,
+        "upper90": 0.5971429562454993,
+        "ridge": 0.3848656740620185,
+        "knn": 0.26411265334487777
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-11 01:00:00",
+        "prediction": 0.31635954568854274,
+        "lower90": 0.043705753146491555,
+        "upper90": 0.589013338230594,
+        "ridge": 0.363953988611495,
+        "knn": 0.2687651027655904
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-11 03:00:00",
+        "prediction": 0.3431691588465884,
+        "lower90": 0.0705153663045372,
+        "upper90": 0.6158229513886395,
+        "ridge": 0.418870434455364,
+        "knn": 0.26746788323781284
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-11 05:00:00",
+        "prediction": 0.35088677562169185,
+        "lower90": 0.07823298307964066,
+        "upper90": 0.623540568163743,
+        "ridge": 0.42220994218411645,
+        "knn": 0.27956360905926725
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 07:00:00",
+        "prediction": 0.27725888591553827,
+        "lower90": 0.004605093373487079,
+        "upper90": 0.5499126784575894,
+        "ridge": 0.2703379214935337,
+        "knn": 0.28417985033754284
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 09:00:00",
+        "prediction": 0.2888186955309823,
+        "lower90": 0.016164902988931085,
+        "upper90": 0.5614724880730335,
+        "ridge": 0.3053834552904356,
+        "knn": 0.272253935771529
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 11:00:00",
+        "prediction": 0.2726774857860239,
+        "lower90": 2.369324397272221e-05,
+        "upper90": 0.545331278328075,
+        "ridge": 0.25490252928196366,
+        "knn": 0.29045244229008416
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 13:00:00",
+        "prediction": 0.26091861087272455,
+        "lower90": 0.0,
+        "upper90": 0.5335724034147757,
+        "ridge": 0.24348003633548101,
+        "knn": 0.2783571854099681
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 15:00:00",
+        "prediction": 0.30404877229348454,
+        "lower90": 0.03139497975143335,
+        "upper90": 0.5767025648355357,
+        "ridge": 0.33582705523255774,
+        "knn": 0.27227048935441134
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 17:00:00",
+        "prediction": 0.25456719080404305,
+        "lower90": 0.0,
+        "upper90": 0.5272209833460942,
+        "ridge": 0.26015021100567326,
+        "knn": 0.24898417060241287
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 19:00:00",
+        "prediction": 0.27252734021231384,
+        "lower90": 0.0,
+        "upper90": 0.545181132754365,
+        "ridge": 0.30651881373880896,
+        "knn": 0.23853586668581866
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 21:00:00",
+        "prediction": 0.2713762925322434,
+        "lower90": 0.0,
+        "upper90": 0.5440300850742945,
+        "ridge": 0.3128764011270396,
+        "knn": 0.2298761839374471
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 23:00:00",
+        "prediction": 0.26213834643048384,
+        "lower90": 0.0,
+        "upper90": 0.534792138972535,
+        "ridge": 0.2946915354803469,
+        "knn": 0.2295851573806208
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-21 01:00:00",
+        "prediction": 0.24417800770366146,
+        "lower90": 0.0,
+        "upper90": 0.5168318002457126,
+        "ridge": 0.25946939522306545,
+        "knn": 0.22888662018425748
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-21 03:00:00",
+        "prediction": 0.23105433673273001,
+        "lower90": 0.0,
+        "upper90": 0.5037081292747811,
+        "ridge": 0.25068088732442734,
+        "knn": 0.21142778614103266
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-21 05:00:00",
+        "prediction": 0.21866376866670106,
+        "lower90": 0.0,
+        "upper90": 0.49131756120875225,
+        "ridge": 0.23113817775328066,
+        "knn": 0.20618935958012147
+      }
+    ]
+  },
+  "q2": {
+    "alpha": 0.1,
+    "validation": {
+      "n": 372,
+      "RMSE": 0.2205527287332131,
+      "MAE": 0.07631026154690368,
+      "R2": 0.46624864281849243
+    },
+    "lags": [
+      {
+        "variable": "原水浊度",
+        "peak_lag_h": 0.0,
+        "effective_lag_h": 2.227020561519539,
+        "lag_ci90_low": 1.651198186210233,
+        "lag_ci90_high": 3.7120687105244357,
+        "cumulative_standardized_effect": 0.02022687038027061,
+        "effect_ci90_low": 0.012533632668869065,
+        "effect_ci90_high": 0.033512594931621745,
+        "direction": "正向"
+      },
+      {
+        "variable": "原水pH",
+        "peak_lag_h": 4.0,
+        "effective_lag_h": 3.3616596950011868,
+        "lag_ci90_low": 1.8991767696459605,
+        "lag_ci90_high": 3.963351395825202,
+        "cumulative_standardized_effect": 0.0008812636251755083,
+        "effect_ci90_low": -0.0013407977291050143,
+        "effect_ci90_high": 0.0033918034812254814,
+        "direction": "正向"
+      },
+      {
+        "variable": "矾投加量",
+        "peak_lag_h": 4.0,
+        "effective_lag_h": 3.239276582758665,
+        "lag_ci90_low": 2.118428036611722,
+        "lag_ci90_high": 4.208534081241287,
+        "cumulative_standardized_effect": 0.008338620338084003,
+        "effect_ci90_low": -0.004599870476871414,
+        "effect_ci90_high": 0.015249550811937525,
+        "direction": "正向"
+      },
+      {
+        "variable": "原水流量",
+        "peak_lag_h": 6.0,
+        "effective_lag_h": 3.4890402044735818,
+        "lag_ci90_low": 2.552741845182546,
+        "lag_ci90_high": 4.077867511441836,
+        "cumulative_standardized_effect": -3.030076298363507e-05,
+        "effect_ci90_low": -0.006168287079186225,
+        "effect_ci90_high": 0.007027397298078813,
+        "direction": "负向"
+      }
+    ]
+  },
+  "q3": {
+    "alpha": 0.97,
+    "transport_delay_h": 8,
+    "tank_time_constant_h": 65.66159021058112,
+    "equivalent_mean_residence_h": 73.66159021058112,
+    "dynamic_weight": 0.75,
+    "jan_open_loop": {
+      "n": 372,
+      "RMSE": 0.20413681839718503,
+      "MAE": 0.17989351708481435,
+      "R2": 0.026217141088207385
+    },
+    "horizons": [
+      {
+        "horizon_h": 2,
+        "n": 124,
+        "RMSE": 0.14736391088155518,
+        "MAE": 0.08468364535417923,
+        "R2": 0.5436639095115291,
+        "persistence_RMSE": 0.07435203969261106,
+        "persistence_MAE": 0.02411290322580645,
+        "persistence_R2": 0.8838315181182351,
+        "rmse_improvement": -0.07301187118894412
+      },
+      {
+        "horizon_h": 4,
+        "n": 124,
+        "RMSE": 0.16566659491300653,
+        "MAE": 0.11903315773980601,
+        "R2": 0.37634838440838525,
+        "persistence_RMSE": 0.13718071434096257,
+        "persistence_MAE": 0.045564516129032256,
+        "persistence_R2": 0.5723797333702204,
+        "rmse_improvement": -0.02848588057204396
+      },
+      {
+        "horizon_h": 6,
+        "n": 123,
+        "RMSE": 0.1357532903798631,
+        "MAE": 0.12279408027012012,
+        "R2": 0.5016418087162069,
+        "persistence_RMSE": 0.18744972225635262,
+        "persistence_MAE": 0.059430894308943084,
+        "persistence_R2": 0.049809959739777754,
+        "rmse_improvement": 0.05169643187648951
+      },
+      {
+        "horizon_h": 8,
+        "n": 123,
+        "RMSE": 0.18812626956275252,
+        "MAE": 0.14935890330450202,
+        "R2": 0.2609565006522979,
+        "persistence_RMSE": 0.22337398004098327,
+        "persistence_MAE": 0.07154471544715446,
+        "persistence_R2": -0.04192456824088042,
+        "rmse_improvement": 0.03524771047823075
+      },
+      {
+        "horizon_h": 10,
+        "n": 123,
+        "RMSE": 0.1903593622846339,
+        "MAE": 0.1558387771141533,
+        "R2": 0.18144805948431786,
+        "persistence_RMSE": 0.2470936756633919,
+        "persistence_MAE": 0.08764227642276422,
+        "persistence_R2": -0.37918021899527865,
+        "rmse_improvement": 0.056734313378758006
+      },
+      {
+        "horizon_h": 12,
+        "n": 122,
+        "RMSE": 0.16099247326963861,
+        "MAE": 0.14990824365342822,
+        "R2": 0.3030898730910534,
+        "persistence_RMSE": 0.24055775353724362,
+        "persistence_MAE": 0.08581967213114755,
+        "persistence_R2": -0.5559812149442211,
+        "rmse_improvement": 0.07956528026760501
+      }
+    ],
+    "sensitivity": [
+      {
+        "operational_day": "2026-02-01",
+        "scenario": "原水浊度突增50%（6小时）",
+        "mean_change_12h": 0.0035290158888718814,
+        "max_abs_change_12h": 0.014993523307187506,
+        "peak_signed_change_12h": 0.014993523307187506
+      },
+      {
+        "operational_day": "2026-02-01",
+        "scenario": "矾投加量增加10%（6小时）",
+        "mean_change_12h": 0.023542217019816576,
+        "max_abs_change_12h": 0.03772383948711999,
+        "peak_signed_change_12h": 0.03772383948711999
+      },
+      {
+        "operational_day": "2026-02-01",
+        "scenario": "矾投加量减少10%（6小时）",
+        "mean_change_12h": -0.023542217019816642,
+        "max_abs_change_12h": 0.03772383948712005,
+        "peak_signed_change_12h": -0.03772383948712005
+      },
+      {
+        "operational_day": "2026-02-10",
+        "scenario": "原水浊度突增50%（6小时）",
+        "mean_change_12h": 0.0033158264014001015,
+        "max_abs_change_12h": 0.013931628765209259,
+        "peak_signed_change_12h": 0.013931628765209259
+      },
+      {
+        "operational_day": "2026-02-10",
+        "scenario": "矾投加量增加10%（6小时）",
+        "mean_change_12h": 0.02354759880006559,
+        "max_abs_change_12h": 0.03772383948711999,
+        "peak_signed_change_12h": 0.03772383948711999
+      },
+      {
+        "operational_day": "2026-02-10",
+        "scenario": "矾投加量减少10%（6小时）",
+        "mean_change_12h": -0.023547598800065524,
+        "max_abs_change_12h": 0.03772383948711994,
+        "peak_signed_change_12h": -0.03772383948711994
+      },
+      {
+        "operational_day": "2026-02-20",
+        "scenario": "原水浊度突增50%（6小时）",
+        "mean_change_12h": 0.0036053663638867845,
+        "max_abs_change_12h": 0.01518264864558766,
+        "peak_signed_change_12h": 0.01518264864558766
+      },
+      {
+        "operational_day": "2026-02-20",
+        "scenario": "矾投加量增加10%（6小时）",
+        "mean_change_12h": 0.019625615281233934,
+        "max_abs_change_12h": 0.0314365329059334,
+        "peak_signed_change_12h": 0.0314365329059334
+      },
+      {
+        "operational_day": "2026-02-20",
+        "scenario": "矾投加量减少10%（6小时）",
+        "mean_change_12h": -0.019625615281233855,
+        "max_abs_change_12h": 0.03143653290593329,
+        "peak_signed_change_12h": -0.03143653290593329
+      }
+    ],
+    "interval_abs_error_q90": 0.2644636658461344,
+    "specified_rows": [
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 07:00:00",
+        "prediction": 0.34736581202359534,
+        "lower90": 0.08290214617746094,
+        "upper90": 0.6118294778697297,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 08:00:00",
+        "prediction": 0.38252603821976416,
+        "lower90": 0.11806237237362976,
+        "upper90": 0.6469897040658985,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 09:00:00",
+        "prediction": 0.417686264415933,
+        "lower90": 0.15322259856979858,
+        "upper90": 0.6821499302620674,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 10:00:00",
+        "prediction": 0.4086487950582951,
+        "lower90": 0.1441851292121607,
+        "upper90": 0.6731124609044294,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 11:00:00",
+        "prediction": 0.3996113257006572,
+        "lower90": 0.13514765985452282,
+        "upper90": 0.6640749915467916,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 12:00:00",
+        "prediction": 0.3965441072501398,
+        "lower90": 0.13208044140400538,
+        "upper90": 0.6610077730962742,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 13:00:00",
+        "prediction": 0.3934768887996224,
+        "lower90": 0.129013222953488,
+        "upper90": 0.6579405546457568,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 14:00:00",
+        "prediction": 0.39147640475793366,
+        "lower90": 0.12701273891179926,
+        "upper90": 0.6559400706040681,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 15:00:00",
+        "prediction": 0.389475920716245,
+        "lower90": 0.12501225487011058,
+        "upper90": 0.6539395865623794,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 16:00:00",
+        "prediction": 0.3649396824652309,
+        "lower90": 0.1004760166190965,
+        "upper90": 0.6294033483113652,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 17:00:00",
+        "prediction": 0.34040344421421687,
+        "lower90": 0.07593977836808247,
+        "upper90": 0.6048671100603513,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 18:00:00",
+        "prediction": 0.33749283144510556,
+        "lower90": 0.07302916559897116,
+        "upper90": 0.6019564972912399,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-01",
+        "timestamp": "2026-02-01 19:00:00",
+        "prediction": 0.3345822186759942,
+        "lower90": 0.07011855282985979,
+        "upper90": 0.5990458845221286,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 07:00:00",
+        "prediction": 0.46128511355272395,
+        "lower90": 0.19682144770658955,
+        "upper90": 0.7257487793988584,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 08:00:00",
+        "prediction": 0.4625446430963913,
+        "lower90": 0.19808097725025692,
+        "upper90": 0.7270083089425257,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 09:00:00",
+        "prediction": 0.4638041726400587,
+        "lower90": 0.1993405067939243,
+        "upper90": 0.7282678384861931,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 10:00:00",
+        "prediction": 0.47311994190708506,
+        "lower90": 0.20865627606095066,
+        "upper90": 0.7375836077532194,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 11:00:00",
+        "prediction": 0.48243571117411144,
+        "lower90": 0.21797204532797704,
+        "upper90": 0.7468993770202459,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 12:00:00",
+        "prediction": 0.4972885940419216,
+        "lower90": 0.2328249281957872,
+        "upper90": 0.761752259888056,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 13:00:00",
+        "prediction": 0.5121414769097318,
+        "lower90": 0.24767781106359738,
+        "upper90": 0.7766051427558662,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 14:00:00",
+        "prediction": 0.5219879614163766,
+        "lower90": 0.2575242955702422,
+        "upper90": 0.786451627262511,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 15:00:00",
+        "prediction": 0.5318344459230214,
+        "lower90": 0.267370780076887,
+        "upper90": 0.7962981117691559,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 16:00:00",
+        "prediction": 0.539356216579103,
+        "lower90": 0.27489255073296864,
+        "upper90": 0.8038198824252374,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 17:00:00",
+        "prediction": 0.5468779872351845,
+        "lower90": 0.28241432138905015,
+        "upper90": 0.8113416530813189,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 18:00:00",
+        "prediction": 0.5485955107480021,
+        "lower90": 0.28413184490186766,
+        "upper90": 0.8130591765941364,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-10",
+        "timestamp": "2026-02-10 19:00:00",
+        "prediction": 0.5503130342608196,
+        "lower90": 0.28584936841468517,
+        "upper90": 0.8147767001069539,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 07:00:00",
+        "prediction": 0.275867366256313,
+        "lower90": 0.011403700410178574,
+        "upper90": 0.5403310321024474,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 08:00:00",
+        "prediction": 0.2740663227568676,
+        "lower90": 0.009602656910733198,
+        "upper90": 0.5385299886030019,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 09:00:00",
+        "prediction": 0.2722652792574222,
+        "lower90": 0.007801613411287822,
+        "upper90": 0.5367289451035566,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 10:00:00",
+        "prediction": 0.28057880282732583,
+        "lower90": 0.016115136981191436,
+        "upper90": 0.5450424686734603,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 11:00:00",
+        "prediction": 0.2888923263972295,
+        "lower90": 0.024428660551095105,
+        "upper90": 0.553355992243364,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 12:00:00",
+        "prediction": 0.3089251375540859,
+        "lower90": 0.044461471707951505,
+        "upper90": 0.5733888034002204,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 13:00:00",
+        "prediction": 0.3289579487109423,
+        "lower90": 0.0644942828648079,
+        "upper90": 0.5934216145570768,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 14:00:00",
+        "prediction": 0.3749663929350864,
+        "lower90": 0.11050272708895198,
+        "upper90": 0.6394300587812207,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 15:00:00",
+        "prediction": 0.4209748371592304,
+        "lower90": 0.156511171313096,
+        "upper90": 0.6854385030053648,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 16:00:00",
+        "prediction": 0.4164131406790816,
+        "lower90": 0.15194947483294718,
+        "upper90": 0.680876806525216,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 17:00:00",
+        "prediction": 0.41185144419893277,
+        "lower90": 0.14738777835279837,
+        "upper90": 0.6763151100450672,
+        "support": "原始2小时网格"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 18:00:00",
+        "prediction": 0.4024984927021774,
+        "lower90": 0.138034826856043,
+        "upper90": 0.6669621585483119,
+        "support": "连续状态线性插值"
+      },
+      {
+        "operational_day": "2026-02-20",
+        "timestamp": "2026-02-20 19:00:00",
+        "prediction": 0.393145541205422,
+        "lower90": 0.1286818753592876,
+        "upper90": 0.6576092070515565,
+        "support": "原始2小时网格"
+      }
+    ]
+  },
+  "q4": {
+    "daily": [
+      {
+        "date": "2026-01-01",
+        "source": "监测实测",
+        "max_ntu": 0.19,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-02",
+        "source": "监测实测",
+        "max_ntu": 0.22,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-03",
+        "source": "监测实测",
+        "max_ntu": 0.18,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-04",
+        "source": "监测实测",
+        "max_ntu": 0.17,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-05",
+        "source": "监测实测",
+        "max_ntu": 0.18,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-06",
+        "source": "监测实测",
+        "max_ntu": 0.18,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-07",
+        "source": "监测实测",
+        "max_ntu": 0.2,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-08",
+        "source": "监测实测",
+        "max_ntu": 0.24,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-09",
+        "source": "监测实测",
+        "max_ntu": 0.74,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-10",
+        "source": "监测实测",
+        "max_ntu": 2.15,
+        "max_excess": 1.15,
+        "exceedance_count": 4,
+        "total_exceedance_h": 8,
+        "longest_exceedance_h": 8,
+        "risk": "高风险",
+        "conservative_risk90": "高风险"
+      },
+      {
+        "date": "2026-01-11",
+        "source": "监测实测",
+        "max_ntu": 0.43,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-12",
+        "source": "监测实测",
+        "max_ntu": 0.36,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-13",
+        "source": "监测实测",
+        "max_ntu": 0.36,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-14",
+        "source": "监测实测",
+        "max_ntu": 0.66,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-15",
+        "source": "监测实测",
+        "max_ntu": 1.37,
+        "max_excess": 0.3700000000000001,
+        "exceedance_count": 2,
+        "total_exceedance_h": 4,
+        "longest_exceedance_h": 4,
+        "risk": "中风险",
+        "conservative_risk90": "中风险"
+      },
+      {
+        "date": "2026-01-16",
+        "source": "监测实测",
+        "max_ntu": 0.32,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-17",
+        "source": "监测实测",
+        "max_ntu": 0.19,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-18",
+        "source": "监测实测",
+        "max_ntu": 0.19,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-19",
+        "source": "监测实测",
+        "max_ntu": 0.29,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-20",
+        "source": "监测实测",
+        "max_ntu": 0.23,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-21",
+        "source": "监测实测",
+        "max_ntu": 0.25,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-22",
+        "source": "监测实测",
+        "max_ntu": 0.29,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-23",
+        "source": "监测实测",
+        "max_ntu": 0.31,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-24",
+        "source": "监测实测",
+        "max_ntu": 0.31,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-25",
+        "source": "监测实测",
+        "max_ntu": 0.34,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-26",
+        "source": "监测实测",
+        "max_ntu": 0.3,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-27",
+        "source": "监测实测",
+        "max_ntu": 0.31,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-28",
+        "source": "监测实测",
+        "max_ntu": 0.41,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-29",
+        "source": "监测实测",
+        "max_ntu": 0.36,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-30",
+        "source": "监测实测",
+        "max_ntu": 0.4,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-01-31",
+        "source": "监测实测",
+        "max_ntu": 0.35,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-01",
+        "source": "混合模型预测",
+        "max_ntu": 0.417686264415933,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-02",
+        "source": "混合模型预测",
+        "max_ntu": 0.3600774521822223,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-03",
+        "source": "混合模型预测",
+        "max_ntu": 0.4721497752683721,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-04",
+        "source": "混合模型预测",
+        "max_ntu": 0.3413938373858379,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-05",
+        "source": "混合模型预测",
+        "max_ntu": 0.44904173684595694,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-06",
+        "source": "混合模型预测",
+        "max_ntu": 0.4455640257894825,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-07",
+        "source": "混合模型预测",
+        "max_ntu": 0.3996669699031425,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-08",
+        "source": "混合模型预测",
+        "max_ntu": 0.4157934983735601,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-09",
+        "source": "混合模型预测",
+        "max_ntu": 0.45838484603934054,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-10",
+        "source": "混合模型预测",
+        "max_ntu": 0.5503130342608196,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-11",
+        "source": "混合模型预测",
+        "max_ntu": 0.47151756252476396,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-12",
+        "source": "混合模型预测",
+        "max_ntu": 0.39053182578765216,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-13",
+        "source": "混合模型预测",
+        "max_ntu": 0.40897204066639714,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-14",
+        "source": "混合模型预测",
+        "max_ntu": 0.34636442762774855,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-15",
+        "source": "混合模型预测",
+        "max_ntu": 0.32332228982716926,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-16",
+        "source": "混合模型预测",
+        "max_ntu": 0.32519753843537247,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-17",
+        "source": "混合模型预测",
+        "max_ntu": 0.3381346364396724,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-18",
+        "source": "混合模型预测",
+        "max_ntu": 0.2911585958185783,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-19",
+        "source": "混合模型预测",
+        "max_ntu": 0.38620696375221203,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-20",
+        "source": "混合模型预测",
+        "max_ntu": 0.4209748371592304,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-21",
+        "source": "混合模型预测",
+        "max_ntu": 0.5304330739367602,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-22",
+        "source": "混合模型预测",
+        "max_ntu": 0.471333352071192,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-23",
+        "source": "混合模型预测",
+        "max_ntu": 0.45299050152739617,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-24",
+        "source": "混合模型预测",
+        "max_ntu": 0.32990426534914863,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-25",
+        "source": "混合模型预测",
+        "max_ntu": 0.29891089189473424,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-26",
+        "source": "混合模型预测",
+        "max_ntu": 1.4459511353493035,
+        "max_excess": 0.44595113534930353,
+        "exceedance_count": 2,
+        "total_exceedance_h": 4,
+        "longest_exceedance_h": 4,
+        "risk": "中风险",
+        "conservative_risk90": "高风险"
+      },
+      {
+        "date": "2026-02-27",
+        "source": "混合模型预测",
+        "max_ntu": 0.3839431232768862,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-02-28",
+        "source": "混合模型预测",
+        "max_ntu": 0.3076835398635464,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-01",
+        "source": "监测实测",
+        "max_ntu": 0.48,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-02",
+        "source": "监测实测",
+        "max_ntu": 0.49,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-03",
+        "source": "监测实测",
+        "max_ntu": 0.51,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-04",
+        "source": "监测实测",
+        "max_ntu": 0.52,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-05",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-06",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-07",
+        "source": "监测实测",
+        "max_ntu": 0.54,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-08",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-09",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-10",
+        "source": "监测实测",
+        "max_ntu": 0.55,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-11",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-12",
+        "source": "监测实测",
+        "max_ntu": 1.55,
+        "max_excess": 0.55,
+        "exceedance_count": 3,
+        "total_exceedance_h": 6,
+        "longest_exceedance_h": 4,
+        "risk": "高风险",
+        "conservative_risk90": "高风险"
+      },
+      {
+        "date": "2026-03-13",
+        "source": "监测实测",
+        "max_ntu": 1.09,
+        "max_excess": 0.09000000000000008,
+        "exceedance_count": 1,
+        "total_exceedance_h": 2,
+        "longest_exceedance_h": 2,
+        "risk": "低风险",
+        "conservative_risk90": "低风险"
+      },
+      {
+        "date": "2026-03-14",
+        "source": "监测实测",
+        "max_ntu": 0.6,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-15",
+        "source": "监测实测",
+        "max_ntu": 0.63,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-16",
+        "source": "监测实测",
+        "max_ntu": 0.67,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-17",
+        "source": "监测实测",
+        "max_ntu": 0.81,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-18",
+        "source": "监测实测",
+        "max_ntu": 0.67,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-19",
+        "source": "监测实测",
+        "max_ntu": 0.71,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-20",
+        "source": "监测实测",
+        "max_ntu": 0.88,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-21",
+        "source": "监测实测",
+        "max_ntu": 0.7,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-22",
+        "source": "监测实测",
+        "max_ntu": 0.7,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-23",
+        "source": "监测实测",
+        "max_ntu": 0.76,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-24",
+        "source": "监测实测",
+        "max_ntu": 0.75,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-25",
+        "source": "监测实测",
+        "max_ntu": 0.76,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-26",
+        "source": "监测实测",
+        "max_ntu": 0.77,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-27",
+        "source": "监测实测",
+        "max_ntu": 0.68,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-28",
+        "source": "监测实测",
+        "max_ntu": 0.23,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-29",
+        "source": "监测实测",
+        "max_ntu": 0.28,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-30",
+        "source": "监测实测",
+        "max_ntu": 0.34,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-31",
+        "source": "监测实测",
+        "max_ntu": 0.27,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      }
+    ],
+    "march": [
+      {
+        "date": "2026-03-01",
+        "source": "监测实测",
+        "max_ntu": 0.48,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-02",
+        "source": "监测实测",
+        "max_ntu": 0.49,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-03",
+        "source": "监测实测",
+        "max_ntu": 0.51,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-04",
+        "source": "监测实测",
+        "max_ntu": 0.52,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-05",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-06",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-07",
+        "source": "监测实测",
+        "max_ntu": 0.54,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-08",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-09",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-10",
+        "source": "监测实测",
+        "max_ntu": 0.55,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-11",
+        "source": "监测实测",
+        "max_ntu": 0.56,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-12",
+        "source": "监测实测",
+        "max_ntu": 1.55,
+        "max_excess": 0.55,
+        "exceedance_count": 3,
+        "total_exceedance_h": 6,
+        "longest_exceedance_h": 4,
+        "risk": "高风险",
+        "conservative_risk90": "高风险"
+      },
+      {
+        "date": "2026-03-13",
+        "source": "监测实测",
+        "max_ntu": 1.09,
+        "max_excess": 0.09000000000000008,
+        "exceedance_count": 1,
+        "total_exceedance_h": 2,
+        "longest_exceedance_h": 2,
+        "risk": "低风险",
+        "conservative_risk90": "低风险"
+      },
+      {
+        "date": "2026-03-14",
+        "source": "监测实测",
+        "max_ntu": 0.6,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-15",
+        "source": "监测实测",
+        "max_ntu": 0.63,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-16",
+        "source": "监测实测",
+        "max_ntu": 0.67,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-17",
+        "source": "监测实测",
+        "max_ntu": 0.81,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-18",
+        "source": "监测实测",
+        "max_ntu": 0.67,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-19",
+        "source": "监测实测",
+        "max_ntu": 0.71,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-20",
+        "source": "监测实测",
+        "max_ntu": 0.88,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-21",
+        "source": "监测实测",
+        "max_ntu": 0.7,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-22",
+        "source": "监测实测",
+        "max_ntu": 0.7,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-23",
+        "source": "监测实测",
+        "max_ntu": 0.76,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-24",
+        "source": "监测实测",
+        "max_ntu": 0.75,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-25",
+        "source": "监测实测",
+        "max_ntu": 0.76,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-26",
+        "source": "监测实测",
+        "max_ntu": 0.77,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-27",
+        "source": "监测实测",
+        "max_ntu": 0.68,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-28",
+        "source": "监测实测",
+        "max_ntu": 0.23,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-29",
+        "source": "监测实测",
+        "max_ntu": 0.28,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-30",
+        "source": "监测实测",
+        "max_ntu": 0.34,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      },
+      {
+        "date": "2026-03-31",
+        "source": "监测实测",
+        "max_ntu": 0.27,
+        "max_excess": 0.0,
+        "exceedance_count": 0,
+        "total_exceedance_h": 0,
+        "longest_exceedance_h": 0,
+        "risk": "安全",
+        "conservative_risk90": "安全"
+      }
+    ],
+    "proportions": [
+      {
+        "risk": "安全",
+        "days": 85,
+        "proportion": 0.9444444444444444
+      },
+      {
+        "risk": "低风险",
+        "days": 1,
+        "proportion": 0.011111111111111112
+      },
+      {
+        "risk": "中风险",
+        "days": 2,
+        "proportion": 0.022222222222222223
+      },
+      {
+        "risk": "高风险",
+        "days": 2,
+        "proportion": 0.022222222222222223
+      }
+    ],
+    "rules": [
+      {
+        "risk": "安全",
+        "criterion": "最大NTU≤1"
+      },
+      {
+        "risk": "低风险",
+        "criterion": "0<最大超标幅度≤0.20 且最长连续超标≤4h"
+      },
+      {
+        "risk": "中风险",
+        "criterion": "未达高风险，且最大超标幅度≤0.50、最长连续超标≤8h"
+      },
+      {
+        "risk": "高风险",
+        "criterion": "最大超标幅度>0.50 或最长连续超标>8h"
+      }
+    ]
+  }
+}
